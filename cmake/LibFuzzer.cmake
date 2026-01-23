@@ -1,4 +1,4 @@
-function(myproject_check_libfuzzer_support var_name)
+function(derpy_skeleton_cpp_cmake_check_libfuzzer_support var_name)
   set(LibFuzzerTestSource
       "
 #include <cstdint>

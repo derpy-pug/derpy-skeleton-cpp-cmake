@@ -1,5 +1,5 @@
 function(
-  myproject_enable_sanitizers
+  derpy_skeleton_cpp_cmake_enable_sanitizers
   project_name
   ENABLE_SANITIZER_ADDRESS
   ENABLE_SANITIZER_LEAK

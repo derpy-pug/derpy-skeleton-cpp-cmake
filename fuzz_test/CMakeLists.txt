@@ -6,8 +6,8 @@ find_package(fmt)
 add_executable(fuzz_tester fuzz_tester.cpp)
 target_link_libraries(
   fuzz_tester
-  PRIVATE myproject_options
-          myproject_warnings
+  PRIVATE derpy_skeleton_cpp_cmake_options
+          derpy_skeleton_cpp_cmake_warnings
           fmt::fmt
           -coverage
           -fsanitize=fuzzer)
